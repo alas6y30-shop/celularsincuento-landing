@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Celular Sin Cuento</title>
+<meta name="claude:search" content="Página de venta de un curso ilustrado en español, de 26 módulos y $20.000 de pago único, para pagar, cobrar y recibir dinero desde el celular sin caer en estafas. Tiene menú fijo, un ejemplo de comprobante falso frente a la cuenta real, un mini juego de cuatro casos para ponerse a prueba, pestañas por momento, preguntas frecuentes y botones para pagar o escribir por WhatsApp. Colores azul marino, amarillo y verde, con letra grande.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: una columna, letra grande (20px) para vista cansada. Azul marino de marca, amarillo solo para la acción,
+   verde solo para "confirmado". Momento audaz: la prueba de 4 casos, que enseña antes de vender. */
+:root{
+  --navy:#0d1f3d; --navy-2:#16305c; --ink:#14213a; --muted:#4a5a75;
+  --paper:#f2f6fc; --card:#ffffff; --line:#d5dcea;
+  --yellow:#fdd54a; --yellow-ink:#3b2d00; --green:#0f7a52; --green-bg:#dff5ea; --red:#b3261e; --red-bg:#fde8e6;
+  --display:"Archivo","Arial Black",Arial,sans-serif; --body:"Atkinson Hyperlegible","Segoe UI",Arial,sans-serif;
+  --shadow:0 10px 30px -14px rgba(13,31,61,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:116px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:20px;line-height:1.55;padding-bottom:84px}
+h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:14px 26px;border-radius:14px;font-weight:700;font-size:1.05rem;text-decoration:none;text-align:center;border:0;cursor:pointer;font-family:var(--body);transition:transform .15s,background .15s}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,summary:focus-visible,a:focus-visible,button:focus-visible{outline:4px solid #7aa7ff;outline-offset:3px}
+.btn-main{background:var(--yellow);color:var(--yellow-ink)}
+.btn-main:hover{background:#ffe17a}
+.btn-alt{border:2px solid currentColor;background:transparent;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#prog{position:fixed;left:0;top:0;height:5px;width:0;background:var(--yellow);z-index:60}
+.top{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.top .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{font-family:var(--display);font-weight:800;font-size:1.15rem;text-decoration:none}
+.brand span{color:var(--yellow)}
+.top .buy{min-height:44px;padding:8px 18px;font-size:.95rem;border-radius:10px}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:0 20px 10px;scrollbar-width:none;max-width:1040px;margin:0 auto}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;text-decoration:none;font-weight:700;font-size:.95rem;padding:8px 14px;border-radius:999px;background:#ffffff14;color:#dbe5f5}
+.nav a.on{background:var(--yellow);color:var(--yellow-ink)}
+</style>
+<div id="prog" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#inicio">Celular <span>Sin Cuento</span></a>
+    <a class="btn btn-main buy" href="https://checkout.wompi.co/l/D5zUjm" rel="noopener">Comprar $20.000</a>
+  </div>
+  <nav class="nav" aria-label="Secciones">
+    <a href="#inicio">Inicio</a>
+    <a href="#prueba">Pruébese</a>
+    <a href="#revisiones">4 revisiones</a>
+    <a href="#aprende">Qué aprende</a>
+    <a href="#fuentes">Fuentes</a>
+    <a href="#como">Cómo funciona</a>
+    <a href="#preguntas">Preguntas</a>
+  </nav>
+</header>
+
+<style>
+.hero{background:radial-gradient(900px 420px at 85% -10%,#2b5aa8 0%,transparent 60%),linear-gradient(180deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:36px 0 60px}
+.hero-grid{display:grid;gap:36px}
+.eyebrow{display:inline-block;background:#ffffff1a;border-radius:999px;padding:6px 14px;font-size:.9rem;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(2.1rem,6.4vw,3.6rem);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.lead{margin-top:18px;font-size:1.15rem;max-width:34em;color:#e4ebf7}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.price{margin-top:16px;font-size:1rem;color:#c9d5ea}
+.price strong{color:#fff;font-size:1.35rem}
+.cmp{display:grid;gap:16px}
+.cmp h2{font-family:var(--body);font-size:.95rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#c9d5ea}
+.panel{border-radius:18px;padding:18px 20px;background:#fff;color:var(--ink);box-shadow:var(--shadow)}
+.panel .tag{display:inline-block;font-size:.85rem;font-weight:700;border-radius:8px;padding:3px 10px;margin-bottom:10px}
+.fake .tag{background:var(--red-bg);color:var(--red)}
+.real .tag{background:var(--green-bg);color:var(--green)}
+.fake .big{font-family:var(--display);font-weight:800;font-size:1.5rem}
+.fake .amt{font-size:2rem;font-family:var(--display);font-weight:800;font-variant-numeric:tabular-nums;margin-top:4px}
+.fake small,.real small{color:var(--muted);font-size:.9rem}
+.real{outline:4px solid var(--green);outline-offset:-4px;animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(15,122,82,.0),var(--shadow)}50%{box-shadow:0 0 0 10px rgba(15,122,82,.22),var(--shadow)}}
+.row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.row:first-of-type{border-top:0}
+.note{font-size:.88rem;color:#c9d5ea}
+.go{display:inline-flex;gap:8px;align-items:center;margin-top:22px;color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+@media (min-width:860px){.hero-grid{grid-template-columns:1.1fr .9fr;align-items:center}}
+</style>
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Curso ilustrado · 26 módulos · letra grande</span>
+      <h1>Antes de entregar, confirme que <em>la plata sí llegó.</em></h1>
+      <p class="lead">Aprenda a pagar, cobrar y recibir dinero desde el celular sin caer en estafas, y qué hacer si ya le pasó. Con dibujos, paso a paso, sin palabras raras.</p>
+      <div class="cta-row">
+        <a class="btn btn-main" href="https://checkout.wompi.co/l/D5zUjm" rel="noopener">Comprar por $20.000</a>
+        <a class="btn btn-alt" href="#prueba">Probar con 4 casos (1 minuto)</a>
+      </div>
+      <p class="price"><strong>$20.000</strong> pago único. Sin mensualidades. El pago se hace en la pasarela de pagos Wompi.</p>
+    </div>
+    <div class="cmp" aria-label="Ejemplo: comprobante falso frente a la cuenta real">
+      <h2>Un ejemplo de lo que enseña</h2>
+      <div class="panel fake">
+        <span class="tag">Lo que le muestra el comprador</span>
+        <div class="big">Transferencia exitosa</div>
+        <div class="amt">$850.000</div>
+        <small>Captura de pantalla. Cualquiera la puede fabricar.</small>
+      </div>
+      <div class="panel real">
+        <span class="tag">Lo que dice SU cuenta, en SU app</span>
+        <div class="row"><span>Movimientos de hoy</span><b>Ninguno nuevo</b></div>
+        <div class="row"><span>Saldo disponible</span><b>$0</b></div>
+        <small>Si no aparece en su app, el pago no llegó. No entregue.</small>
+      </div>
+      <p class="note">Ejemplo ilustrativo con datos inventados. No es una aplicación real.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.strip{background:var(--card);border-bottom:1px solid var(--line)}
+.strip ul{list-style:none;margin:0;padding:18px 0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.strip li{display:flex;gap:10px;align-items:center;font-weight:700;font-size:1rem}
+.strip li::before{content:"";flex:none;width:12px;height:12px;border-radius:3px;background:var(--green)}
+section.block{padding:60px 0}
+.block h2{font-size:clamp(1.7rem,4.6vw,2.4rem);font-weight:800}
+.sub{margin-top:12px;color:var(--muted);max-width:40em}
+</style>
+<section class="strip" aria-label="Qué incluye">
+  <div class="wrap">
+    <ul>
+      <li>26 módulos con dibujos</li>
+      <li>Examen final</li>
+      <li>Tarjeta de bolsillo</li>
+      <li>Plantillas de reclamo</li>
+      <li>Guía ilustrada para cajeros</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.quiz{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow);max-width:760px}
+.qhead{display:flex;justify-content:space-between;gap:12px;font-weight:700;color:var(--muted);font-size:.95rem}
+.dots{display:flex;gap:6px}
+.dots i{width:28px;height:8px;border-radius:99px;background:var(--line)}
+.dots i.done{background:var(--green)}
+.dots i.cur{background:var(--navy)}
+.q-text{margin-top:16px;font-family:var(--display);font-weight:700;font-size:1.3rem;line-height:1.3}
+.q-sit{margin-top:8px;color:var(--muted)}
+.opts{display:grid;gap:12px;margin-top:20px}
+.opt{min-height:60px;text-align:left;padding:14px 18px;border-radius:14px;border:2px solid var(--line);background:var(--paper);font:inherit;font-weight:700;cursor:pointer;color:var(--ink)}
+.opt:hover:not([disabled]){border-color:var(--navy-2)}
+.opt[disabled]{cursor:default}
+.opt.ok{border-color:var(--green);background:var(--green-bg)}
+.opt.bad{border-color:var(--red);background:var(--red-bg)}
+.fb{margin-top:16px;padding:14px 18px;border-radius:12px;background:var(--paper);display:none}
+.fb.show{display:block}
+.fb b{display:block;font-family:var(--display);margin-bottom:4px}
+.next{margin-top:16px}
+.res{text-align:center;padding:10px 0}
+.res .score{font-family:var(--display);font-weight:800;font-size:2.6rem}
+.res .cta-row{justify-content:center}
+.tiny{margin-top:16px;font-size:.88rem;color:var(--muted)}
+</style>
+<section class="block" id="prueba">
+  <div class="wrap">
+    <h2>¿Usted qué haría? Pruébese en 1 minuto</h2>
+    <p class="sub">Cuatro situaciones que le pasan a la gente todos los días. Toque la respuesta que daría y vea si acertó.</p>
+    <div class="quiz" id="quiz" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.chk{background:var(--navy);color:#fff}
+.chk .sub{color:#c9d5ea}
+.chkbox{margin-top:26px;max-width:760px;display:grid;gap:12px}
+.ci{display:flex;gap:16px;align-items:center;min-height:68px;padding:14px 18px;border-radius:16px;background:#ffffff14;border:2px solid #ffffff26;color:#fff;font:inherit;font-weight:700;text-align:left;cursor:pointer;width:100%}
+.ci .bx{flex:none;width:34px;height:34px;border-radius:10px;border:3px solid #ffffff80;display:grid;place-items:center;font-family:var(--display);color:transparent}
+.ci[aria-pressed="true"]{background:#0f7a5244;border-color:#6ee7b7}
+.ci[aria-pressed="true"] .bx{background:#6ee7b7;border-color:#6ee7b7;color:var(--navy)}
+.chkdone{margin-top:6px;padding:16px 20px;border-radius:14px;background:#6ee7b722;border:2px solid #6ee7b7;display:none}
+.chkdone.show{display:block}
+.chkrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:10px}
+.cost{background:var(--card)}
+.amts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.amt-b{min-height:54px;padding:10px 20px;border-radius:999px;border:2px solid var(--line);background:var(--paper);font:inherit;font-weight:700;cursor:pointer;color:var(--ink);font-variant-numeric:tabular-nums}
+.amt-b[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.costout{margin-top:20px;padding:22px;border-radius:18px;background:var(--paper);border:1px solid var(--line);max-width:760px}
+.costout b{font-family:var(--display);font-size:1.5rem}
+</style>
+<section class="block chk" id="revisiones">
+  <div class="wrap">
+    <h2>Las 4 revisiones antes de cobrar</h2>
+    <p class="sub">Un regalo del curso. Toque cada paso cuando lo haga. Si falla uno solo, no entregue.</p>
+    <div class="chkbox" id="chkbox"></div>
+    <div class="chkdone" id="chkdone" aria-live="polite"><b>Las cuatro están cumplidas. Ahora sí puede entregar.</b>
+      <div class="chkrow"><button class="btn btn-main" id="copy">Copiar estas 4 revisiones</button><span id="copied" style="font-size:.95rem"></span></div>
+      <p style="margin-top:12px;font-size:.95rem;color:#dbe5f5">Péguelas en un chat o imprímalas y téngalas junto a la caja. El curso trae 26 módulos con más casos.</p></div>
+  </div>
+</section>
+
+<section class="block cost" id="costo">
+  <div class="wrap">
+    <h2>¿Cuánto le costaría un solo error?</h2>
+    <p class="sub">Elija un valor de venta y compare con el costo del curso.</p>
+    <div class="amts" id="amts" role="group" aria-label="Valor de la venta"></div>
+    <div class="costout" id="costout" aria-live="polite"></div>
+    <p class="tiny" style="margin-top:12px;font-size:.88rem;color:var(--muted)">Cálculo simple con el precio de $20.000. No es una promesa de resultados: ninguna medida da seguridad total.</p>
+  </div>
+</section>
+
+<style>
+.tabs{display:flex;gap:8px;margin-top:28px;flex-wrap:wrap}
+.tab{min-height:52px;padding:10px 22px;border-radius:999px;border:2px solid var(--line);background:var(--card);font:inherit;font-weight:700;cursor:pointer;color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tabpanel{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;max-width:760px;box-shadow:var(--shadow)}
+.tabpanel ul{margin:0;padding-left:1.1em;display:grid;gap:14px}
+.tabpanel li::marker{color:var(--green)}
+.mod{display:inline-block;margin-left:6px;font-size:.82rem;font-weight:700;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:0 7px;white-space:nowrap}
+</style>
+<section class="block" id="aprende" style="padding-top:20px">
+  <div class="wrap">
+    <h2>Qué aprende, en tres momentos</h2>
+    <p class="sub">El curso no se queda en reconocer estafas. Le enseña qué hacer antes, durante y después, con pasos que puede repetir.</p>
+    <div class="tabs" role="tablist" aria-label="Momentos">
+      <button class="tab" role="tab" id="t0" aria-selected="true" aria-controls="p0">1. Antes</button>
+      <button class="tab" role="tab" id="t1" aria-selected="false" aria-controls="p1">2. Durante</button>
+      <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="p2">3. Después</button>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="p0" aria-labelledby="t0">
+      <ul>
+        <li>Confirmar en su propia app que el pago sí entró <span class="mod">Módulo 8</span></li>
+        <li>Registrar su llave Bre-B solo desde la app de su banco <span class="mod">Módulo 6</span></li>
+        <li>Activar la verificación en dos pasos de WhatsApp <span class="mod">Módulo 1</span></li>
+      </ul>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+      <ul>
+        <li>Qué decir y cómo colgar cuando le llaman «del banco» <span class="mod">Módulo 12</span></li>
+        <li>Cuándo no entregar, aunque el comprador insista</li>
+        <li>Por qué el código de 6 números no se le da a nadie</li>
+      </ul>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+      <ul>
+        <li>El orden de pasos: banco, bloqueo, pruebas y denuncia <span class="mod">Módulos 11 a 13 y 17</span></li>
+        <li>Plantillas de reclamo para no empezar de cero</li>
+        <li>Dónde denunciar</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.src{background:var(--card)}
+.srcgrid{display:grid;gap:14px;margin-top:26px}
+.fact{border-left:6px solid var(--green);background:var(--paper);border-radius:10px;padding:16px 20px}
+.fact b{font-family:var(--display);font-size:1.2rem}
+.fact small{display:block;margin-top:6px;color:var(--muted);font-size:.9rem}
+.src .sub{margin-top:22px}
+@media (min-width:860px){.srcgrid{grid-template-columns:repeat(3,1fr)}}
+</style>
+<section class="block src" id="fuentes">
+  <div class="wrap">
+    <h2>Con datos de fuentes públicas</h2>
+    <p class="sub">El contenido se apoya en comunicados y recomendaciones publicados por entidades del Estado colombiano. Usted puede buscarlos y comprobarlos.</p>
+    <div class="srcgrid">
+      <div class="fact"><b>29,9 % de los casos que atiende el CAI Virtual son estafas en compras y ventas por internet.</b><small>Fuente: Policía Nacional de Colombia, comunicado del 26 de noviembre de 2026.</small></div>
+      <div class="fact"><b>Registrar la llave Bre-B es gratis y se hace solo en la app o la página de su banco.</b><small>Fuente: recomendaciones del Banco de la República sobre Bre-B.</small></div>
+      <div class="fact"><b>Verifique siempre por los canales oficiales y no comparta contraseñas ni códigos.</b><small>Fuente: recomendaciones de seguridad de la Superintendencia Financiera de Colombia.</small></div>
+    </div>
+    <p class="sub">Celular Sin Cuento es un curso independiente. No estamos afiliados a bancos, a Nequi, a la Policía ni a ninguna entidad del Estado.</p>
+  </div>
+</section>
+
+<style>
+.steps{counter-reset:s;list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px;max-width:760px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px 20px 78px;position:relative;box-shadow:var(--shadow)}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--display);font-weight:800;display:grid;place-items:center}
+.steps b{display:block;font-family:var(--display);font-size:1.15rem}
+</style>
+<section class="block" id="como">
+  <div class="wrap">
+    <h2>Cómo funciona</h2>
+    <ol class="steps">
+      <li><b>Paga $20.000 en Wompi</b>Es un pago único, hecho en la pasarela de pagos. Esta página no recibe sus datos bancarios.</li>
+      <li><b>Recibe el curso y la guía</b>El curso ilustrado en PDF y la guía para cajeros sobre cómo verificar pagos recibidos en Nequi, DaviPlata y Bancolombia.</li>
+      <li><b>Lee a su ritmo</b>Un módulo a la vez, con letra grande. Al final hace el examen y guarda su tarjeta de bolsillo.</li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--card)}
+details{border:1px solid var(--line);border-radius:14px;background:var(--paper);margin-top:12px;max-width:760px}
+summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;font-size:1.05rem;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--display);font-size:1.6rem;line-height:1;color:var(--navy-2)}
+details[open] summary::after{content:"–"}
+details p{padding:0 22px 20px;color:var(--muted)}
+</style>
+<section class="block faq" id="preguntas">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Necesito saber de tecnología?</summary><p>No. Está escrito sin palabras raras, con dibujos y letra grande. Cada módulo explica un solo tema.</p></details>
+    <details><summary>¿Es solo para quien paga, o también sirve para quien cobra?</summary><p>Sirve para los dos. Incluye cómo confirmar pagos recibidos y una guía ilustrada para cajeros y comercios.</p></details>
+    <details><summary>¿El curso me garantiza que no me van a estafar?</summary><p>No. Ninguna medida da seguridad total. El curso le enseña hábitos y pasos de verificación que reducen el riesgo, y qué hacer si ya le pasó.</p></details>
+    <details><summary>¿Cuánto cuesta y qué incluye?</summary><p>$20.000, pago único. Incluye 26 módulos ilustrados, examen final, tarjeta de bolsillo, plantillas de reclamo y la guía para cajeros.</p></details>
+    <details><summary>¿Qué pasa si el enlace de pago o el acceso no funciona?</summary><p>Escríbanos por WhatsApp al 323 662 8865 y lo resolvemos. Ese es el soporte que ofrecemos.</p></details>
+    <details><summary>¿Quién está detrás de Celular Sin Cuento?</summary><p>Es un proyecto independiente de Medellín, Colombia. Puede escribirnos por WhatsApp al 323 662 8865.</p></details>
+  </div>
+</section>
+
+<style>
+.final{background:var(--navy);color:#fff;text-align:center;padding:60px 0}
+.final h2{font-size:clamp(1.7rem,4.6vw,2.4rem);font-weight:800}
+.final p{margin:14px auto 0;max-width:34em;color:#dbe5f5}
+.final .cta-row{justify-content:center}
+footer{background:#091731;color:#9fb0cd;font-size:.85rem;padding:22px 0;text-align:center}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:55;background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(13,31,61,.4);transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.sticky b{font-family:var(--display);font-size:1.1rem;line-height:1.1}
+.sticky small{display:block;color:var(--muted);font-size:.8rem}
+.sticky .btn{min-height:50px;padding:10px 20px}
+</style>
+<section class="final">
+  <div class="wrap">
+    <h2>Compruebe antes de entregar.</h2>
+    <p>Por $20.000, una sola vez, tenga a mano los pasos que lo protegen cuando alguien le dice «ya le mandé la plata».</p>
+    <div class="cta-row">
+      <a class="btn btn-main" href="https://checkout.wompi.co/l/D5zUjm" rel="noopener">Comprar por $20.000</a>
+      <a class="btn btn-alt" href="https://wa.me/573236628865?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20curso%20Celular%20Sin%20Cuento" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">Celular Sin Cuento · Medellín, Colombia · WhatsApp 323 662 8865<br>Curso independiente. No afiliado a bancos, Nequi, la Policía ni entidades del Estado. Los datos citados vienen de comunicados públicos de cada entidad.</div>
+</footer>
+<div class="sticky" id="sticky">
+  <div class="wrap">
+    <div><b>Curso completo</b><small>26 módulos · pago único</small></div>
+    <a class="btn btn-main" href="https://checkout.wompi.co/l/D5zUjm" rel="noopener">Comprar $20.000</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  /* Barra de avance y botón fijo */
+  var prog=$("#prog"), sticky=$("#sticky"), hero=$("#inicio");
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    prog.style.width=(max>0?(h.scrollTop/max*100):0)+"%";
+    sticky.classList.toggle("show", hero.getBoundingClientRect().bottom<0);
+  }
+  addEventListener("scroll",onScroll,{passive:true}); onScroll();
+
+  /* Menú: sección activa */
+  var links=$$(".nav a"), secs=links.map(function(a){return $(a.getAttribute("href"))});
+  function mark(){
+    var y=140, cur=0;
+    secs.forEach(function(s,i){ if(s && s.getBoundingClientRect().top<=y) cur=i; });
+    links.forEach(function(a,i){ a.classList.toggle("on",i===cur); });
+    var on=links[cur]; if(on && on.scrollIntoView){ var n=$(".nav"); n.scrollTo({left:on.offsetLeft-20,behavior:"auto"}); }
+  }
+  addEventListener("scroll",mark,{passive:true}); mark();
+
+  /* Pestañas */
+  var tabs=$$(".tab");
+  tabs.forEach(function(t,i){
+    t.addEventListener("click",function(){
+      tabs.forEach(function(x,j){
+        x.setAttribute("aria-selected",j===i?"true":"false");
+        $("#p"+j).hidden=(j!==i);
+      });
+    });
+  });
+
+  /* Prueba de 4 casos */
+  var cases=[
+    {sit:"Vende algo por $850.000. El comprador le muestra una captura que dice «Transferencia exitosa» y quiere llevárselo ya.",
+     q:"¿Qué hace?",
+     o:["Entrega, la captura dice que ya pagó","Abro mi app y busco el pago en Movimientos antes de entregar"],ok:1,
+     fb:"Una captura no es un pago. Se entrega solo cuando el dinero aparece en su propia app, con su clave."},
+    {sit:"Le llaman «del banco»: hay un movimiento sospechoso y le piden el código de 6 números que le acaba de llegar por mensaje.",
+     q:"¿Qué hace?",
+     o:["Le doy el código para que cancelen el movimiento","Digo «voy a llamar yo al banco», cuelgo y llamo al número de mi tarjeta"],ok:1,
+     fb:"Los códigos no se dan a nadie. Si es el banco de verdad, usted lo puede comprobar llamando al número oficial."},
+    {sit:"El comprador dice que le pagó de más y le pide devolver la diferencia por transferencia.",
+     q:"¿Qué hace?",
+     o:["Le devuelvo la diferencia para quedar bien","No devuelvo nada hasta ver el pago completo en mi propia app"],ok:1,
+     fb:"Es un truco conocido. Si el pago nunca llegó, usted perdería la mercancía y también la devolución."},
+    {sit:"Le llega un mensaje: «Registre su llave Bre-B en este enlace». Parece oficial.",
+     q:"¿Qué hace?",
+     o:["Abro el enlace y la registro","No lo abro. Si quiero registrarla, entro yo a la app de mi banco"],ok:1,
+     fb:"Registrar la llave es gratis y se hace solo en la app o la página de su banco, no por enlaces de mensajes."}
+  ];
+  var i=0, score=0, box=$("#quiz");
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function head(){
+    var d="";for(var k=0;k<cases.length;k++){d+='<i class="'+(k<i?"done":(k===i?"cur":""))+'"></i>';}
+    return '<div class="qhead"><span>'+(i<cases.length?'Caso '+(i+1)+' de '+cases.length:'Su resultado')+'</span><span class="dots" aria-hidden="true">'+d+'</span></div>';
+  }
+  function show(){
+    if(i>=cases.length){ return end(); }
+    var c=cases[i];
+    box.innerHTML=head()+'<div class="q-text">'+esc(c.q)+'</div><p class="q-sit">'+esc(c.sit)+'</p><div class="opts">'+
+      c.o.map(function(t,k){return '<button class="opt" data-k="'+k+'">'+esc(t)+'</button>'}).join("")+
+      '</div><div class="fb" id="fb"></div><div id="nx"></div>';
+    $$(".opt",box).forEach(function(b){b.addEventListener("click",function(){answer(+b.getAttribute("data-k"))})});
+  }
+  function answer(k){
+    var c=cases[i], good=(k===c.ok); if(good) score++;
+    $$(".opt",box).forEach(function(b,j){
+      b.disabled=true;
+      if(j===c.ok) b.classList.add("ok");
+      else if(j===k) b.classList.add("bad");
+    });
+    var fb=$("#fb"); fb.innerHTML='<b>'+(good?"Correcto.":"No es la mejor opción.")+'</b>'+esc(c.fb); fb.classList.add("show");
+    $("#nx").innerHTML='<button class="btn btn-main next" id="go">'+(i<cases.length-1?"Siguiente caso":"Ver mi resultado")+'</button>';
+    $("#go").addEventListener("click",function(){i++;show();});
+    $("#go").focus();
+  }
+  function end(){
+    var msg = score===cases.length ? "Muy bien: ya reconoce los trucos más comunes." :
+              score>=2 ? "Va por buen camino. Los módulos del curso le dan los pasos completos." :
+              "Es normal: estos trucos están hechos para confundir. El curso se los explica paso a paso.";
+    box.innerHTML=head()+'<div class="res"><div class="score">'+score+' de '+cases.length+'</div><p>'+msg+'</p>'+
+      '<div class="cta-row"><a class="btn btn-main" href="https://checkout.wompi.co/l/D5zUjm" rel="noopener">Comprar el curso por $20.000</a>'+
+      '<button class="btn btn-alt" id="again" style="color:var(--ink)">Repetir la prueba</button></div></div>'+
+      '<p class="tiny">Ejemplos educativos. El curso cubre muchos más casos y qué hacer si ya le pasó.</p>';
+    $("#again").addEventListener("click",function(){i=0;score=0;show();});
+  }
+  show();
+
+  /* Las 4 revisiones */
+  var steps=["Abro MI aplicación, con MI clave","Entro a «Movimientos»","Busco el pago: exitoso, con el valor y la hora","Confirmo que mi saldo subió"];
+  var cb=$("#chkbox");
+  cb.innerHTML=steps.map(function(t,k){return '<button class="ci" aria-pressed="false" data-k="'+k+'"><span class="bx" aria-hidden="true">✓</span><span>'+(k+1)+'. '+esc(t)+'</span></button>'}).join("");
+  function upd(){
+    var n=$$(".ci",cb).filter(function(b){return b.getAttribute("aria-pressed")==="true"}).length;
+    $("#chkdone").classList.toggle("show",n===steps.length);
+  }
+  $$(".ci",cb).forEach(function(b){b.addEventListener("click",function(){
+    b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true"); upd();
+  })});
+  $("#copy").addEventListener("click",function(){
+    var txt="Las 4 revisiones antes de entregar:\n"+steps.map(function(t,k){return (k+1)+". "+t}).join("\n")+"\nSi falla una sola, no entrego.\n(Celular Sin Cuento)";
+    var msg=$("#copied");
+    try{ navigator.clipboard.writeText(txt).then(function(){msg.textContent="Copiado."},function(){msg.textContent="No se pudo copiar. Selecciónelas y cópielas."}); }
+    catch(e){ msg.textContent="No se pudo copiar. Selecciónelas y cópielas."; }
+  });
+
+  /* Costo de un error */
+  var vals=[50000,150000,500000,850000], ab=$("#amts"), out=$("#costout");
+  function fmt(n){return "$"+n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,".")}
+  ab.innerHTML=vals.map(function(v){return '<button class="amt-b" aria-pressed="false" data-v="'+v+'">'+fmt(v)+'</button>'}).join("");
+  function pick(v){
+    $$(".amt-b",ab).forEach(function(b){b.setAttribute("aria-pressed",+b.getAttribute("data-v")===v?"true":"false")});
+    var n=Math.floor(v/20000), t=n>=1?"Perder "+fmt(v)+" equivale a <b>"+n+(n===1?" curso":" cursos")+"</b> de $20.000.":"Perder "+fmt(v)+" es más de lo que cuesta pensarlo dos veces: el curso vale $20.000.";
+    out.innerHTML='<p>'+t+'</p><div class="cta-row"><a class="btn btn-main" href="https://checkout.wompi.co/l/D5zUjm" rel="noopener">Comprar por $20.000</a></div>';
+  }
+  $$(".amt-b",ab).forEach(function(b){b.addEventListener("click",function(){pick(+b.getAttribute("data-v"))})});
+  pick(150000);
+})();
+</script>
+</body>
+</html>
