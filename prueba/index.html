@@ -156,4 +156,15 @@ function finish(){
 }
 start();
 </script>
+<script data-goatcounter="https://celularsincuento.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener("click",function(e){
+  var a=e.target.closest?e.target.closest("a[href]"):null;
+  if(!a||!window.goatcounter||!window.goatcounter.count) return;
+  var h=a.href,n=null;
+  if(h.indexOf("checkout.wompi.co")>-1) n="clic-comprar";
+  else if(h.indexOf("https://wa.me/")===0) n="clic-whatsapp";
+  if(n) window.goatcounter.count({path:n,title:n,event:true});
+},true);
+</script>
 </body></html>
