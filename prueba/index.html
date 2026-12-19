@@ -1,0 +1,159 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Prueba tu conocimiento | Celular Sin Cuento</title>
+<meta name="description" content="Prueba tu conocimiento: 10 situaciones del curso Celular Sin Cuento sobre pagos y estafas digitales en Colombia. Una pregunta por pantalla, con letra grande. Se aprueba con 8 de 10.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light;
+  --bg:#F5F6FA; --surface:#FFFFFF; --fg:#14284A; --muted:#4A5873; --line:#D5DAE6;
+  --navy:#14284A; --on-navy:#FFFFFF; --accent:#F59E0B; --on-accent:#14284A;
+  --ok:#0F7A4D; --ok-bg:#E3F6EC; --bad:#B3261E; --bad-bg:#FCE9E7; --focus:#1D5FD1;
+  --font-body:'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --font-head:'Lexend','Atkinson Hyperlegible',system-ui,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;
+  --bg:#0C1730; --surface:#142447; --fg:#F1F4FA; --muted:#B4BFD6; --line:#2B3D66;
+  --navy:#0A1328; --accent:#FFB02E; --ok:#4BDA9A; --ok-bg:#12372B; --bad:#FF8A80; --bad-bg:#44201F; --focus:#7FB0FF}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:19px;line-height:1.5;padding:0 16px 40px}
+.wrap{max-width:720px;margin:0 auto}
+header.top{background:var(--navy);color:var(--on-navy);margin:0 -16px;padding:20px 16px;border-bottom:4px solid var(--accent)}
+header.top .in{max-width:720px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-family:var(--font-head);font-weight:700;font-size:20px;letter-spacing:.01em}
+.brand span{color:var(--accent)}
+.tag{font-size:15px;opacity:.9}
+h1,h2{font-family:var(--font-head);line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,6vw,38px)}
+h2{font-size:clamp(22px,4.6vw,28px)}
+main{padding-top:28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 1px 0 var(--line)}
+p{margin:0 0 14px}
+.muted{color:var(--muted)}
+label{display:block;font-weight:700;margin-bottom:8px}
+input[type=text]{width:100%;font:inherit;font-size:20px;padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--fg)}
+button,.btn{font:inherit;font-weight:700;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:14px 26px;border-radius:14px;border:0;background:var(--accent);color:var(--on-accent);font-size:20px;text-decoration:none}
+.btn.alt{background:transparent;color:var(--fg);border:2px solid var(--fg)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.facts{display:grid;gap:10px;margin:18px 0 22px;padding:0;list-style:none}
+.facts li{display:flex;gap:12px;align-items:flex-start}
+.facts b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--navy);color:var(--on-navy);display:grid;place-items:center;font-size:16px}
+.progress{display:flex;justify-content:space-between;font-size:16px;color:var(--muted);margin-bottom:8px}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:22px}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.opts{display:grid;gap:12px;margin:20px 0 0;padding:0;list-style:none}
+.opt{width:100%;text-align:left;background:var(--bg);color:var(--fg);border:2px solid var(--line);border-radius:14px;padding:16px 18px;font-size:19px;font-weight:400;min-height:60px;display:flex;gap:14px;align-items:flex-start}
+.opt .k{flex:none;width:32px;height:32px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;font-weight:700;font-size:16px}
+.opt:hover:not([disabled]){border-color:var(--fg)}
+.opt.right{background:var(--ok-bg);border-color:var(--ok);color:var(--fg)}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad);color:var(--fg)}
+.opt.right .k{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.wrong .k{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt[disabled]{cursor:default}
+.fb{margin-top:20px;border-radius:14px;padding:16px 18px;border-left:8px solid}
+.fb.ok{background:var(--ok-bg);border-color:var(--ok)}
+.fb.no{background:var(--bad-bg);border-color:var(--bad)}
+.fb strong{display:block;font-family:var(--font-head);margin-bottom:4px}
+.score{font-family:var(--font-head);font-weight:700;font-size:clamp(56px,16vw,92px);line-height:1;margin:6px 0}
+.score small{font-size:.35em;color:var(--muted);font-weight:600}
+.badge{display:inline-block;padding:6px 14px;border-radius:99px;font-weight:700;font-size:17px}
+.badge.ok{background:var(--ok-bg);color:var(--ok);border:2px solid var(--ok)}
+.badge.no{background:var(--bad-bg);color:var(--bad);border:2px solid var(--bad)}
+.rev{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.rev li{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg);font-size:17px}
+.rev li b{color:var(--bad)}
+.note{font-size:15px;color:var(--muted);margin-top:22px}
+footer{max-width:720px;margin:26px auto 0;font-size:15px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style></head><body>
+<header class="top"><div class="in"><div class="brand">Celular <span>Sin Cuento</span></div><div class="tag">Prueba tu conocimiento</div></div></header>
+<div class="wrap"><main id="app" aria-live="polite"></main>
+<footer>Esta prueba es de autoevaluación: sus respuestas no se guardan ni se envían. Si no abre el curso o el enlace de pago, escríbanos por WhatsApp al 323 662 8865.</footer></div>
+
+<script>
+var Q = [{"t": "1. Le llaman \"del banco\" y le piden el código que le llegó por mensaje. ¿Qué hace?", "o": ["Se lo da, porque la llamada suena segura", "Cuelga y llama usted al número impreso en su tarjeta", "Le pide que lo repita para estar seguro", "Le da solo los tres primeros números"], "c": 1, "ok": "Correcto. Ningún banco pide códigos ni claves. Cuelgue y llame usted al número de su tarjeta (Camino 1, módulo 2).", "mal": "No. Ningún banco pide códigos ni claves por llamada. Lo correcto es colgar y llamar usted al número impreso en su tarjeta (Camino 1, módulo 2)."}, {"t": "2. Un familiar le escribe desde un número nuevo y le pide dinero. ¿Qué hace?", "o": ["Le transfiere rápido porque es urgente", "Le pide que le mande una foto de su cédula", "Llama al número de siempre y pide la palabra clave familiar", "Le responde por el mismo chat que no puede"], "c": 2, "ok": "Correcto. Verifique por otro camino: llame al número de siempre y pida la palabra clave (módulos 2 y 12).", "mal": "No. El estafador controla ese chat. Verifique llamando al número de siempre y pidiendo la palabra clave familiar (módulos 2 y 12)."}, {"t": "3. Le llega un código de WhatsApp que usted no pidió. ¿Qué hace?", "o": ["Lo comparte con quien se lo pida, si es conocido", "No lo comparte y activa la verificación en dos pasos", "Lo borra y no hace nada más", "Lo comparte solo con \"soporte\" de WhatsApp"], "c": 1, "ok": "Correcto. Nunca comparta ese código y active la verificación en dos pasos (módulo 1).", "mal": "No. Ese código es la llave de su cuenta: no se comparte con nadie, ni con \"soporte\". Active la verificación en dos pasos (módulo 1)."}, {"t": "4. Un comprador le muestra la captura de un pago de más y le pide devolver la diferencia. ¿Qué hace?", "o": ["Devuelve la diferencia para quedar bien", "Mira su propia cuenta; si el dinero no está, no entrega ni devuelve nada", "Confía en la captura porque se ve real", "Le pide otro comprobante por WhatsApp"], "c": 1, "ok": "Correcto. Una captura no es dinero: mire su cuenta (módulos 8 y 20).", "mal": "No. Una captura de pantalla se falsifica fácil. Mire su propia aplicación; si el dinero no aparece, no entregue ni devuelva (módulos 8 y 20)."}, {"t": "5. Una oferta de empleo le cobra una \"inscripción\". ¿Qué hace?", "o": ["Paga, porque es poco dinero", "No paga: un empleo real no cobra por contratarlo", "Paga la mitad y la otra mitad después", "Paga solo si le muestran una foto del contrato"], "c": 1, "ok": "Correcto. Un empleo real no cobra por contratarlo (módulo 14).", "mal": "No. Un empleo real no cobra por contratarlo. Verifique que la empresa exista antes de dar dinero o datos (módulo 14)."}, {"t": "6. Le dicen que \"acepte\" una transferencia Bre-B entrando a un enlace. ¿Qué hace?", "o": ["Entra al enlace para recibir el dinero", "No toca el enlace: para recibir dinero no hay que aceptar nada", "Entra solo si el enlace viene de un conocido", "Responde el mensaje pidiendo más datos"], "c": 1, "ok": "Correcto. Para recibir dinero por Bre-B no hay que aceptar nada ni abrir enlaces (módulos 5 y 10).", "mal": "No. El dinero entra solo; nadie le pide aceptar nada por un enlace. No lo toque y avise a su banco (módulos 5 y 10)."}, {"t": "7. Hace 10 minutos hizo una transferencia a un estafador. ¿Qué hace primero?", "o": ["Le escribe al estafador para pedirle que devuelva el dinero", "Hace otra transferencia para \"arreglar\" el error", "Llama ya a su entidad y reporta; luego guarda pruebas y denuncia", "Espera a mañana para ver si el dinero regresa"], "c": 2, "ok": "Correcto. Primero reporte a su entidad, rápido; luego guarde pruebas y denuncie (módulos 11, 13 y 17).", "mal": "No. Cada minuto cuenta: llame primero a su entidad y reporte. Luego guarde pruebas y denuncie. Nunca haga otro envío para \"recuperar\" (módulos 11, 13 y 17)."}, {"t": "8. Compró en una tienda en internet con tarjeta y el producto no llegó. ¿Qué hace?", "o": ["Nada: ya no hay manera de reclamar", "Pide la reversión del pago: 5 días hábiles para quejarse al vendedor y avisar a su banco", "Vuelve a comprar el mismo producto", "Le escribe una reseña a la tienda y espera"], "c": 1, "ok": "Correcto. Reversión del pago: 5 días hábiles para quejarse al vendedor y notificar a su banco (módulos 7 y 17).", "mal": "No. En compras con tarjeta o PSE existe la reversión del pago: 5 días hábiles para quejarse al vendedor por escrito y avisar a su banco (módulos 7 y 17)."}, {"t": "9. Le cobran un crédito que usted nunca pidió. ¿Qué hace?", "o": ["Paga la deuda para que lo dejen en paz", "Avisa por escrito a la entidad y denuncia dentro de los 20 días hábiles (Ley 2573 de 2026)", "Ignora los mensajes de cobro", "Entrega su cédula de nuevo para \"aclarar\""], "c": 1, "ok": "Correcto. Avise por escrito para pedir suspender el cobro y denuncie dentro de los 20 días hábiles (módulo 18).", "mal": "No. No pague ni ignore. Avise por escrito a la entidad para pedir suspender el cobro y denuncie dentro de los 20 días hábiles (módulo 18)."}, {"t": "10. El banco dice que usted entregó la clave y no responde su reclamo. ¿Qué hace?", "o": ["Acepta la respuesta del banco", "Cierra la cuenta y se va a otro banco", "Pide por escrito cómo se autenticó la operación y si hubo alertas, y escala al Defensor del Consumidor Financiero o a la Superfinanciera", "Publica el caso en redes y espera"], "c": 2, "ok": "Correcto. Pida por escrito cómo se autenticó la operación y escale al Defensor del Consumidor Financiero o a la Superfinanciera (módulo 17).", "mal": "No. Pida por escrito cómo se autenticó la operación y si hubo alertas, y escale al Defensor del Consumidor Financiero o a la Superfinanciera (módulo 17)."}];
+var app = document.getElementById('app');
+var state = {name:'', i:0, score:0, wrong:[]};
+var LET = ['A','B','C','D'];
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+// La respuesta correcta no queda siempre en el mismo lugar.
+Q.forEach(function(q,n){
+  var g=(n*3)%q.o.length;
+  var arr=q.o.map(function(t,k){return {t:t,ok:k===q.c};});
+  q.opts=arr.slice(g).concat(arr.slice(0,g));
+});
+
+function start(){
+  app.innerHTML =
+   '<section class="card"><h1>Prueba tu conocimiento: 10 situaciones</h1>'+
+   '<p class="muted" style="margin-top:12px">Cada situación vale 1 punto. Se aprueba con <b>8 de 10</b>.</p>'+
+   '<ul class="facts">'+
+   '<li><b>1</b><span>Lea con calma y toque la respuesta que le parezca mejor.</span></li>'+
+   '<li><b>2</b><span>Verá al instante si acertó y por qué, con el módulo para repasar.</span></li>'+
+   '<li><b>3</b><span>Si no llega a 8, repasa y la vuelve a presentar cuando quiera.</span></li></ul>'+
+   '<label for="nombre">Su nombre (solo se muestra en esta pantalla)</label>'+
+   '<input id="nombre" type="text" autocomplete="name" placeholder="Por ejemplo: Marta Gómez">'+
+   '<div class="row"><button class="btn" id="go">Empezar la prueba</button></div></section>';
+  document.getElementById('go').onclick=function(){
+    var v=document.getElementById('nombre').value.trim();
+    if(!v){document.getElementById('nombre').focus();document.getElementById('nombre').style.borderColor='var(--bad)';return;}
+    state={name:v,i:0,score:0,wrong:[]};ask();
+  };
+}
+
+function ask(){
+  var q=Q[state.i], n=state.i+1;
+  var h='<section class="card"><div class="progress"><span>Situación '+n+' de '+Q.length+'</span><span>Aciertos: '+state.score+'</span></div>'+
+   '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="'+Q.length+'" aria-valuenow="'+state.i+'"><i style="width:'+(state.i/Q.length*100)+'%"></i></div>'+
+   '<h2>'+esc(q.t.replace(/^\d+\.\s*/,''))+'</h2><div class="opts" role="group" aria-label="Respuestas">';
+  q.opts.forEach(function(o,k){
+    h+='<button class="opt" data-k="'+k+'"><span class="k">'+LET[k]+'</span><span>'+esc(o.t)+'</span></button>';
+  });
+  h+='</div><div id="fb"></div></section>';
+  app.innerHTML=h;
+  var btns=app.querySelectorAll('.opt');
+  btns.forEach(function(b){b.onclick=function(){answer(+b.dataset.k,btns);};});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function answer(k,btns){
+  var q=Q[state.i], good=q.opts[k].ok;
+  btns.forEach(function(b,j){
+    b.disabled=true;
+    if(q.opts[j].ok){b.classList.add('right');}
+    else if(j===k){b.classList.add('wrong');}
+  });
+  if(good){state.score++;}else{state.wrong.push({n:state.i+1,t:q.t.replace(/^\d+\.\s*/,''),m:q.mal});}
+  var last=state.i===Q.length-1;
+  document.getElementById('fb').innerHTML=
+    '<div class="fb '+(good?'ok':'no')+'"><strong>'+(good?'Correcto':'Esta no era la respuesta')+'</strong>'+esc(good?q.ok:q.mal)+'</div>'+
+    '<div class="row"><button class="btn" id="next">'+(last?'Ver mi nota':'Siguiente situación')+'</button></div>';
+  var nx=document.getElementById('next');nx.focus();
+  nx.onclick=function(){ if(last){finish();}else{state.i++;ask();} };
+}
+
+function finish(){
+  var pass=state.score>=8;
+  var hoy=new Date().toLocaleDateString('es-CO',{day:'numeric',month:'long',year:'numeric'});
+  var h='<section class="card"><span class="badge '+(pass?'ok':'no')+'">'+(pass?'Aprobado':'Aún no aprueba')+'</span>'+
+    '<div class="score">'+state.score+'<small> de '+Q.length+'</small></div>'+
+    '<h2>'+(pass?esc(state.name)+', usted aprobó la prueba':esc(state.name)+', le faltó poco por repasar')+'</h2>'+
+    '<p class="muted" style="margin-top:10px">'+(pass?'Presentada el '+hoy+'. Ya sabe qué hacer en los momentos de riesgo. Repase la tarjeta de bolsillo cuando lo necesite.':'Se aprueba con 8. Relea los módulos indicados abajo y vuelva a presentarla cuando quiera, sin límite de intentos.')+'</p>';
+  if(state.wrong.length){
+    h+='<h2 style="font-size:20px;margin-top:22px">Para repasar</h2><ul class="rev">';
+    state.wrong.forEach(function(w){h+='<li><b>Situación '+w.n+'.</b> '+esc(w.m)+'</li>';});
+    h+='</ul>';
+  }
+  h+='<div class="row"><button class="btn alt" id="again">'+(pass?'Presentar de nuevo':'Intentar otra vez')+'</button></div>'+
+     '<p class="note">Esta nota es de autoevaluación y no es un título oficial.</p></section>';
+  app.innerHTML=h;
+  document.getElementById('again').onclick=function(){start();};
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+start();
+</script>
+</body></html>
