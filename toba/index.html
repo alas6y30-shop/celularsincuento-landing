@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TOBÁ productos naturales</title>
+<title>Tobá · Aumenta tu bienestar</title>
 <meta name="claude:search" content="Tienda en línea de productos naturales, orgánicos y saludables. La persona elige productos, arma su pedido con cantidades y lo envía por WhatsApp. Diseño verde bosque con tarjetas de producto y un carrito fijo, al estilo de un catálogo de mercado campesino.">
 <meta name="description" content="Productos naturales, orgánicos y saludables del campo colombiano. Arme su pedido y confírmelo por WhatsApp.">
-<meta property="og:title" content="TOBÁ · Productos naturales">
+<meta property="og:title" content="Tobá · Productos naturales">
 <meta property="og:description" content="Productos naturales, orgánicos y saludables del campo colombiano, directo a su casa.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://celularsincuento.shop/toba/">
@@ -14,21 +14,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a12);--ink:light-dark(#122017,#eef4ef);--g:#1f5c3a;--g2:light-dark(#e6f0e9,#16301f);--ac:#f2b705;--mut:light-dark(#4a5a50,#a9b8ae)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1714);--ink:light-dark(#111,#eef3f1);--g:#24594c;--lg:#4c9a3c;--gray:light-dark(#f4f4f4,#15221e);--g2:light-dark(#eaf2ee,#17302a);--ac:#4c9a3c;--mut:light-dark(#4b5753,#a9b8b2)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
 a{color:inherit}
 header{background:var(--g);color:#fff}
+.top{background:var(--gray);color:var(--ink)}
+.top nav{padding:12px 0}
+.brand svg{height:46px;width:auto;display:block}
+.brand .wm{fill:var(--ink)}
+.eyebrow{font-weight:600;color:#bfe3b4;margin:0 0 8px;font-size:18px}
 .w{max-width:1240px;margin:0 auto;padding:0 18px}
 nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px}
 .logo{font-weight:800;font-size:26px;letter-spacing:.02em}
 .hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center;padding:28px 0 44px}
-h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:600}
 .hero p{font-size:18px;max-width:34em;margin:0 0 20px;opacity:.92}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:0;font:600 16px Outfit,sans-serif;cursor:pointer;text-decoration:none}
-.btn.y{background:var(--ac);color:#122017}.btn.g{background:var(--g);color:#fff}
-.btn:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.btn.y{background:var(--lg);color:#fff}.btn.g{background:var(--g);color:#fff}
+.btn:focus-visible{outline:3px solid #111;outline-offset:2px}
 .art svg{width:100%;height:auto;display:block}
 .trust{display:flex;flex-wrap:wrap;gap:10px 22px;background:var(--g2);padding:14px 0;font-weight:600}
 .trust span{display:flex;gap:8px;align-items:center}
@@ -55,7 +60,7 @@ footer{background:var(--g);color:#fff;margin-top:48px;padding:28px 0;font-size:1
 form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}
 label{font-weight:600;font-size:14px;display:grid;gap:4px}
 input,select{font:16px Outfit,sans-serif;min-height:46px;padding:0 12px;border-radius:10px;border:1px solid light-dark(#b9c9bd,#355a42);background:var(--bg);color:var(--ink)}
-.links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.links a:not(.btn){text-decoration:none;font-weight:600}
+.links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.links a:not(.btn){text-decoration:none;font-weight:600;color:var(--ink)}
 @media(max-width:600px){.links a:not(.btn){display:none}}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
 details{border-bottom:1px solid light-dark(#d8e3db,#24402e);padding:14px 0}
@@ -69,17 +74,20 @@ details p{margin:8px 0 0;color:var(--mut)}
 </style>
 </head>
 <body>
+<div class="top"><div class="w">
+  <nav><a class="brand" href="#" aria-label="Tobá, Aumenta tu bienestar"><svg viewBox="0 0 205 70"><circle cx="13" cy="22" r="11" fill="#4c9a3c"/><line x1="46" y1="14" x2="22" y2="56" stroke="#24594c" stroke-width="18" stroke-linecap="round"/><text class="wm" x="72" y="56" font-family="Outfit,sans-serif" font-weight="600" font-size="58">Tobá</text></svg></a><span class="links"><a href="#nosotros">Nosotros</a><a href="#envios">Envíos</a><a href="#preguntas">Preguntas</a><a class="btn y" href="#productos">Ver productos</a></span></nav>
+</div></div>
 <header>
  <div class="w">
-  <nav><span class="logo">TOBÁ</span><span class="links"><a href="#nosotros">Nosotros</a><a href="#envios">Envíos</a><a href="#preguntas">Preguntas</a><a class="btn y" href="#productos">Ver productos</a></span></nav>
   <div class="hero">
    <div>
+    <p class="eyebrow">Aumenta tu bienestar</p>
     <h1>Productos naturales del campo colombiano, directo a su casa</h1>
     <p>Elegimos cada producto con la productora. Usted arma su pedido aquí y lo confirma por WhatsApp en un minuto.</p>
     <a class="btn y" href="#productos">Armar mi pedido</a>
    </div>
    <div class="art" aria-hidden="true">
-    <svg viewBox="0 0 400 300"><rect width="400" height="300" rx="24" fill="#2c7a4d"/><circle cx="320" cy="70" r="42" fill="#f2b705"/><path d="M0 230 Q100 170 200 220 T400 200 V300 H0Z" fill="#174a2c"/><path d="M0 260 Q120 220 240 255 T400 245 V300 H0Z" fill="#0f3520"/><g fill="#8fd19e"><path d="M90 220 C60 160 110 120 120 90 C135 130 160 170 90 220Z"/><path d="M150 230 C150 170 200 150 220 120 C225 170 210 200 150 230Z"/></g><rect x="236" y="150" width="90" height="100" rx="12" fill="#f6efe0"/><rect x="246" y="140" width="70" height="18" rx="6" fill="#c9a36a"/><text x="281" y="210" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="22" fill="#1f5c3a">TOBÁ</text></svg>
+    <svg viewBox="0 0 400 300"><rect width="400" height="300" rx="24" fill="#2f6e5e"/><circle cx="320" cy="70" r="42" fill="#4c9a3c"/><path d="M0 230 Q100 170 200 220 T400 200 V300 H0Z" fill="#1d4a3f"/><path d="M0 260 Q120 220 240 255 T400 245 V300 H0Z" fill="#153a31"/><g fill="#8fd19e"><path d="M90 220 C60 160 110 120 120 90 C135 130 160 170 90 220Z"/><path d="M150 230 C150 170 200 150 220 120 C225 170 210 200 150 230Z"/></g><rect x="236" y="150" width="90" height="100" rx="12" fill="#f6efe0"/><rect x="246" y="140" width="70" height="18" rx="6" fill="#c9a36a"/><text x="281" y="210" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="22" fill="#24594c">Tobá</text></svg>
    </div>
   </div>
  </div>
@@ -105,12 +113,12 @@ details p{margin:8px 0 0;color:var(--mut)}
   <label>Ciudad<input id="ciu" autocomplete="address-level2"></label>
   <label>Dirección<input id="dir" autocomplete="street-address"></label>
   <label>Forma de pago<select id="pag"><option>Nequi</option><option>Transferencia</option><option>Contra entrega</option></select></label>
-  <label class="chk"><input type="checkbox" id="acepto">Autorizo a TOBÁ a usar mis datos solo para gestionar y entregar este pedido, según la política de datos personales de abajo.</label>
+  <label class="chk"><input type="checkbox" id="acepto">Autorizo a Tobá a usar mis datos solo para gestionar y entregar este pedido, según la política de datos personales de abajo.</label>
  </form>
 </main>
 
 <section class="band" id="nosotros"><div class="w two">
- <div><h2>Nosotros</h2><p>TOBÁ lleva a su casa productos naturales, orgánicos y saludables hechos por productores colombianos. Trabajamos directo con quien produce: sin intermediarios de más, con precio justo para el campo y para usted.</p><p id="historia">Pronto le contamos la historia de nuestra productora, cómo cultiva y desde dónde.</p></div>
+ <div><h2>Nosotros</h2><p>Tobá lleva a su casa productos naturales, orgánicos y saludables hechos por productores colombianos. Trabajamos directo con quien produce: sin intermediarios de más, con precio justo para el campo y para usted.</p><p id="historia">Pronto le contamos la historia de nuestra productora, cómo cultiva y desde dónde.</p></div>
  <div id="envios"><h2>Envíos y pagos</h2>
   <p><b>Envíos:</b> despachamos a domicilio en Colombia por transportadora. El costo del envío depende de su ciudad y se lo confirmamos por WhatsApp antes de que pague.</p>
   <p><b>Tiempos:</b> le confirmamos la fecha de despacho y le enviamos el número de guía para que siga su pedido.</p>
@@ -132,7 +140,7 @@ details p{margin:8px 0 0;color:var(--mut)}
  <details class="legal"><summary>Precios</summary><p>Los precios están en pesos colombianos e incluyen impuestos cuando aplican. El envío se cobra aparte y se le informa antes de pagar.</p></details>
 </main>
 
-<footer><div class="w"><b>TOBÁ</b> · Productos naturales, orgánicos y saludables · Colombia<br><span id="wtxt"></span><br><a href="#preguntas">Preguntas frecuentes</a> · <a href="#envios">Envíos</a> · <a href="#nosotros">Nosotros</a></div></footer>
+<footer><div class="w"><b>Tobá</b> · Aumenta tu bienestar<br> · Productos naturales, orgánicos y saludables · Colombia<br><span id="wtxt"></span><br><a href="#preguntas">Preguntas frecuentes</a> · <a href="#envios">Envíos</a> · <a href="#nosotros">Nosotros</a></div></footer>
 
 <div id="bar"><div class="w"><span><span id="items"></span> · <span id="total"></span></span><a class="btn y" id="go" href="#">Pedir por WhatsApp</a></div></div>
 
@@ -155,7 +163,7 @@ if(WHATSAPP)$('wtxt').textContent='Pedidos por WhatsApp: +'+WHATSAPP;
 function msg(){
  const l=PRODUCTOS.map((x,i)=>q[i]?`• ${q[i]} x ${x.n} (${x.p}) = ${cop(q[i]*x.v)}`:'').filter(Boolean);
  const t=PRODUCTOS.reduce((s,x,i)=>s+q[i]*x.v,0);
- return `Hola TOBÁ, quiero hacer este pedido:\n${l.join('\n')}\nSubtotal: ${cop(t)} (sin envío)\n\nNombre: ${$('nom').value}\nCiudad: ${$('ciu').value}\nDirección: ${$('dir').value}\nPago: ${$('pag').value}`;
+ return `Hola Tobá, quiero hacer este pedido:\n${l.join('\n')}\nSubtotal: ${cop(t)} (sin envío)\n\nNombre: ${$('nom').value}\nCiudad: ${$('ciu').value}\nDirección: ${$('dir').value}\nPago: ${$('pag').value}`;
 }
 function draw(){
  const n=q.reduce((a,b)=>a+b,0),t=PRODUCTOS.reduce((s,x,i)=>s+q[i]*x.v,0);
@@ -170,7 +178,7 @@ $('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
 $('f').addEventListener('input',draw);
 $('go').addEventListener('click',e=>{if(!$('acepto').checked||!$('nom').value.trim()||!$('dir').value.trim()){e.preventDefault();$('datos').scrollIntoView({behavior:'smooth'});$('aviso').hidden=false}});
 $('f').addEventListener('change',draw);
-$('go').addEventListener('click',()=>{if($('go').dataset.ok&&window.goatcounter&&goatcounter.count)goatcounter.count({path:'toba-pedido-whatsapp',title:'TOBÁ pedido WhatsApp',event:true})});
+$('go').addEventListener('click',()=>{if($('go').dataset.ok&&window.goatcounter&&goatcounter.count)goatcounter.count({path:'toba-pedido-whatsapp',title:'Tobá pedido WhatsApp',event:true})});
 $('f').addEventListener('submit',e=>e.preventDefault());
 draw();
 }
