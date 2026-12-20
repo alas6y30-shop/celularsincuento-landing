@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOBÁ productos naturales</title>
+<meta name="claude:search" content="Tienda en línea de productos naturales, orgánicos y saludables. La persona elige productos, arma su pedido con cantidades y lo envía por WhatsApp. Diseño verde bosque con tarjetas de producto y un carrito fijo, al estilo de un catálogo de mercado campesino.">
+<meta name="description" content="Productos naturales, orgánicos y saludables del campo colombiano. Arme su pedido y confírmelo por WhatsApp.">
+<meta property="og:title" content="TOBÁ · Productos naturales">
+<meta property="og:description" content="Productos naturales, orgánicos y saludables del campo colombiano, directo a su casa.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://celularsincuento.shop/toba/">
+<script data-goatcounter="https://celularsincuento.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a12);--ink:light-dark(#122017,#eef4ef);--g:#1f5c3a;--g2:light-dark(#e6f0e9,#16301f);--ac:#f2b705;--mut:light-dark(#4a5a50,#a9b8ae)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+a{color:inherit}
+header{background:var(--g);color:#fff}
+.w{max-width:1240px;margin:0 auto;padding:0 18px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px}
+.logo{font-weight:800;font-size:26px;letter-spacing:.02em}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center;padding:28px 0 44px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px}
+.hero p{font-size:18px;max-width:34em;margin:0 0 20px;opacity:.92}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:0;font:600 16px Outfit,sans-serif;cursor:pointer;text-decoration:none}
+.btn.y{background:var(--ac);color:#122017}.btn.g{background:var(--g);color:#fff}
+.btn:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.art svg{width:100%;height:auto;display:block}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;background:var(--g2);padding:14px 0;font-weight:600}
+.trust span{display:flex;gap:8px;align-items:center}
+h2{font-size:32px;line-height:1.1;margin:40px 0 6px}
+.note{color:var(--mut);font-size:14px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{border:1px solid light-dark(#d8e3db,#24402e);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+.ph{aspect-ratio:4/3;background:var(--g2);display:grid;place-items:center}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph b{font-size:56px;color:var(--g);opacity:.5}
+.cb{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{margin:0;font-size:18px}.cb .pr{font-weight:800;font-size:20px}.cb small{color:var(--mut)}
+.qty{display:flex;align-items:center;gap:8px;margin-top:auto}
+.qty button{width:44px;height:44px;border-radius:50%;border:2px solid var(--g);background:transparent;color:var(--ink);font-size:22px;cursor:pointer}
+.qty output{min-width:2ch;text-align:center;font-weight:700;font-size:18px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:10px}
+.how div{background:var(--g2);border-radius:16px;padding:18px}
+.how b{display:block;font-size:34px;color:var(--g);line-height:1}
+footer{background:var(--g);color:#fff;margin-top:48px;padding:28px 0;font-size:15px}
+#bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg);padding:12px 0;transform:translateY(110%);transition:transform .2s}
+#bar.on{transform:none}
+#bar .w{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+#total{font-weight:800;font-size:20px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}
+label{font-weight:600;font-size:14px;display:grid;gap:4px}
+input,select{font:16px Outfit,sans-serif;min-height:46px;padding:0 12px;border-radius:10px;border:1px solid light-dark(#b9c9bd,#355a42);background:var(--bg);color:var(--ink)}
+.links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.links a:not(.btn){text-decoration:none;font-weight:600}
+@media(max-width:600px){.links a:not(.btn){display:none}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+details{border-bottom:1px solid light-dark(#d8e3db,#24402e);padding:14px 0}
+summary{font-weight:600;cursor:pointer;font-size:17px;min-height:28px}
+details p{margin:8px 0 0;color:var(--mut)}
+.band{background:var(--g2);margin-top:40px;padding:6px 0 30px}
+.legal{font-size:14px;color:var(--mut)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;grid-column:1/-1}.chk input{min-height:auto;width:20px;height:20px;margin-top:2px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.art{order:-1;max-width:420px}}
+@media(prefers-reduced-motion:reduce){#bar{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="w">
+  <nav><span class="logo">TOBÁ</span><span class="links"><a href="#nosotros">Nosotros</a><a href="#envios">Envíos</a><a href="#preguntas">Preguntas</a><a class="btn y" href="#productos">Ver productos</a></span></nav>
+  <div class="hero">
+   <div>
+    <h1>Productos naturales del campo colombiano, directo a su casa</h1>
+    <p>Elegimos cada producto con la productora. Usted arma su pedido aquí y lo confirma por WhatsApp en un minuto.</p>
+    <a class="btn y" href="#productos">Armar mi pedido</a>
+   </div>
+   <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 400 300"><rect width="400" height="300" rx="24" fill="#2c7a4d"/><circle cx="320" cy="70" r="42" fill="#f2b705"/><path d="M0 230 Q100 170 200 220 T400 200 V300 H0Z" fill="#174a2c"/><path d="M0 260 Q120 220 240 255 T400 245 V300 H0Z" fill="#0f3520"/><g fill="#8fd19e"><path d="M90 220 C60 160 110 120 120 90 C135 130 160 170 90 220Z"/><path d="M150 230 C150 170 200 150 220 120 C225 170 210 200 150 230Z"/></g><rect x="236" y="150" width="90" height="100" rx="12" fill="#f6efe0"/><rect x="246" y="140" width="70" height="18" rx="6" fill="#c9a36a"/><text x="281" y="210" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="22" fill="#1f5c3a">TOBÁ</text></svg>
+   </div>
+  </div>
+ </div>
+</header>
+<div class="trust"><div class="w" style="display:flex;flex-wrap:wrap;gap:10px 26px"><span>✓ Directo de la productora</span><span>✓ Pedido por WhatsApp</span><span id="pagos">✓ Pago por Nequi, transferencia o contra entrega</span></div></div>
+
+<main class="w">
+ <h2 id="productos">Productos</h2>
+ <p class="note" id="demo">Productos de ejemplo: se reemplazan por el catálogo real antes de compartir el enlace.</p>
+ <div class="grid" id="grid"></div>
+
+ <h2>Cómo comprar</h2>
+ <div class="how">
+  <div><b>1</b>Elija los productos y las cantidades con los botones + y −.</div>
+  <div><b>2</b>Escriba su nombre, ciudad y dirección, y toque «Pedir por WhatsApp».</div>
+  <div><b>3</b>Le confirmamos el total con el envío, la forma de pago y la fecha de entrega.</div>
+ </div>
+
+ <h2 id="datos">Sus datos de entrega</h2>
+ <p class="note" id="aviso" hidden>Escriba su nombre y dirección y marque la autorización de datos para enviar el pedido.</p>
+ <form id="f">
+  <label>Nombre<input id="nom" autocomplete="name"></label>
+  <label>Ciudad<input id="ciu" autocomplete="address-level2"></label>
+  <label>Dirección<input id="dir" autocomplete="street-address"></label>
+  <label>Forma de pago<select id="pag"><option>Nequi</option><option>Transferencia</option><option>Contra entrega</option></select></label>
+  <label class="chk"><input type="checkbox" id="acepto">Autorizo a TOBÁ a usar mis datos solo para gestionar y entregar este pedido, según la política de datos personales de abajo.</label>
+ </form>
+</main>
+
+<section class="band" id="nosotros"><div class="w two">
+ <div><h2>Nosotros</h2><p>TOBÁ lleva a su casa productos naturales, orgánicos y saludables hechos por productores colombianos. Trabajamos directo con quien produce: sin intermediarios de más, con precio justo para el campo y para usted.</p><p id="historia">Pronto le contamos la historia de nuestra productora, cómo cultiva y desde dónde.</p></div>
+ <div id="envios"><h2>Envíos y pagos</h2>
+  <p><b>Envíos:</b> despachamos a domicilio en Colombia por transportadora. El costo del envío depende de su ciudad y se lo confirmamos por WhatsApp antes de que pague.</p>
+  <p><b>Tiempos:</b> le confirmamos la fecha de despacho y le enviamos el número de guía para que siga su pedido.</p>
+  <p><b>Pagos:</b> Nequi, transferencia bancaria o contra entrega donde la transportadora lo permita.</p>
+ </div>
+</div></section>
+
+<main class="w">
+ <h2 id="preguntas">Preguntas frecuentes</h2>
+ <details><summary>¿Cómo sé que mi pedido quedó hecho?</summary><p>Cuando nos llega su mensaje de WhatsApp le respondemos con el total con envío y la forma de pago. El pedido queda confirmado cuando usted nos dice que sí.</p></details>
+ <details><summary>¿Los productos son naturales?</summary><p>Vienen directo de la productora. En la descripción de cada uno le indicamos su presentación y, cuando aplique, su registro sanitario.</p></details>
+ <details><summary>¿Qué pasa si mi producto llega dañado?</summary><p>Escríbanos por WhatsApp dentro de las 48 horas siguientes a la entrega, con una foto del producto y del empaque. Le reponemos el producto o le devolvemos su dinero.</p></details>
+ <details><summary>¿Puedo cambiar o cancelar mi pedido?</summary><p>Sí, mientras no lo hayamos despachado. Escríbanos por WhatsApp.</p></details>
+ <details><summary>¿Venden al por mayor?</summary><p>Escríbanos por WhatsApp y le contamos los precios para tiendas y pedidos grandes.</p></details>
+
+ <h2>Políticas</h2>
+ <details class="legal"><summary>Cambios, devoluciones y derecho de retracto</summary><p>Si un producto llega dañado, vencido o diferente al que pidió, lo reponemos o le devolvemos el dinero, según usted prefiera. Avísenos dentro de las 48 horas siguientes a la entrega. Por tratarse de alimentos y productos perecederos, no aplica el derecho de retracto (Ley 1480 de 2011, artículo 47), salvo en productos no perecederos sin abrir, que puede devolver dentro de los 5 días hábiles siguientes a la entrega; en ese caso el envío de vuelta corre por su cuenta. Si pagó por un medio electrónico, puede solicitar la reversión del pago en los casos del artículo 51 de la misma ley.</p></details>
+ <details class="legal"><summary>Tratamiento de datos personales</summary><p>Los datos que usted escribe (nombre, ciudad, dirección y teléfono de WhatsApp) los usamos solo para gestionar, despachar y hacer seguimiento a su pedido, y se comparten únicamente con la transportadora que lo entrega. No los vendemos ni los usamos para publicidad sin su permiso. Puede pedir conocerlos, corregirlos o borrarlos en cualquier momento escribiéndonos por WhatsApp (Ley 1581 de 2012).</p></details>
+ <details class="legal"><summary>Precios</summary><p>Los precios están en pesos colombianos e incluyen impuestos cuando aplican. El envío se cobra aparte y se le informa antes de pagar.</p></details>
+</main>
+
+<footer><div class="w"><b>TOBÁ</b> · Productos naturales, orgánicos y saludables · Colombia<br><span id="wtxt"></span><br><a href="#preguntas">Preguntas frecuentes</a> · <a href="#envios">Envíos</a> · <a href="#nosotros">Nosotros</a></div></footer>
+
+<div id="bar"><div class="w"><span><span id="items"></span> · <span id="total"></span></span><a class="btn y" id="go" href="#">Pedir por WhatsApp</a></div></div>
+
+<script>
+{
+// ====== EDITE AQUÍ ======
+const WHATSAPP = ''; // número con indicativo, sin + ni espacios. Ej: 573001234567
+const PRODUCTOS = [
+ {n:'Miel de abejas pura', p:'Frasco 500 g', v:28000, img:''},
+ {n:'Café orgánico tostado', p:'Bolsa 500 g', v:32000, img:''},
+ {n:'Panela orgánica', p:'Bloque 1 kg', v:9000, img:''},
+];
+// ========================
+const $=i=>document.getElementById(i);
+const cop=v=>'$'+v.toLocaleString('es-CO');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const q=PRODUCTOS.map(()=>0);
+$('grid').innerHTML=PRODUCTOS.map((x,i)=>`<article class="card"><div class="ph">${x.img?`<img src="${esc(x.img)}" alt="${esc(x.n)}">`:`<b>${esc(x.n[0])}</b>`}</div><div class="cb"><h3>${esc(x.n)}</h3><small>${esc(x.p)}</small><span class="pr">${cop(x.v)}</span><div class="qty"><button data-i="${i}" data-d="-1" aria-label="Quitar ${esc(x.n)}">−</button><output id="q${i}">0</output><button data-i="${i}" data-d="1" aria-label="Agregar ${esc(x.n)}">+</button></div></div></article>`).join('');
+if(WHATSAPP)$('wtxt').textContent='Pedidos por WhatsApp: +'+WHATSAPP;
+function msg(){
+ const l=PRODUCTOS.map((x,i)=>q[i]?`• ${q[i]} x ${x.n} (${x.p}) = ${cop(q[i]*x.v)}`:'').filter(Boolean);
+ const t=PRODUCTOS.reduce((s,x,i)=>s+q[i]*x.v,0);
+ return `Hola TOBÁ, quiero hacer este pedido:\n${l.join('\n')}\nSubtotal: ${cop(t)} (sin envío)\n\nNombre: ${$('nom').value}\nCiudad: ${$('ciu').value}\nDirección: ${$('dir').value}\nPago: ${$('pag').value}`;
+}
+function draw(){
+ const n=q.reduce((a,b)=>a+b,0),t=PRODUCTOS.reduce((s,x,i)=>s+q[i]*x.v,0);
+ q.forEach((v,i)=>$('q'+i).textContent=v);
+ $('items').textContent=n+(n==1?' producto':' productos');
+ $('total').textContent=cop(t);
+ $('bar').classList.toggle('on',n>0);
+ $('go').href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg());
+ $('go').dataset.ok=$('acepto').checked?'1':'';
+}
+$('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;q[i]=Math.max(0,q[i]+ +b.dataset.d);draw()});
+$('f').addEventListener('input',draw);
+$('go').addEventListener('click',e=>{if(!$('acepto').checked||!$('nom').value.trim()||!$('dir').value.trim()){e.preventDefault();$('datos').scrollIntoView({behavior:'smooth'});$('aviso').hidden=false}});
+$('f').addEventListener('change',draw);
+$('go').addEventListener('click',()=>{if($('go').dataset.ok&&window.goatcounter&&goatcounter.count)goatcounter.count({path:'toba-pedido-whatsapp',title:'TOBÁ pedido WhatsApp',event:true})});
+$('f').addEventListener('submit',e=>e.preventDefault());
+draw();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
