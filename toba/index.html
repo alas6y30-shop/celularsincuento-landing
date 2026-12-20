@@ -69,11 +69,21 @@ details p{margin:8px 0 0;color:var(--mut)}
 .band{background:var(--g2);margin-top:40px;padding:6px 0 30px}
 .legal{font-size:14px;color:var(--mut)}
 .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;grid-column:1/-1}.chk input{min-height:auto;width:20px;height:20px;margin-top:2px}
-@media(max-width:720px){.hero{grid-template-columns:1fr}.art{order:-1;max-width:420px}}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:18px 0 26px}.art{display:none}.hero p{font-size:16px}}
+#oferta{background:var(--lg);color:#fff;text-align:center;font-weight:600;padding:10px 16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px}.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--g);background:transparent;color:var(--ink);font:600 15px Outfit,sans-serif;cursor:pointer}.chips button[aria-pressed=true]{background:var(--g);color:#fff}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tags span{font-size:13px;background:var(--g2);color:var(--g);border-radius:999px;padding:2px 10px;font-weight:600}
+.add{min-height:44px;border-radius:999px;border:0;background:var(--g);color:#fff;font:600 16px Outfit,sans-serif;cursor:pointer;margin-top:auto}
+#tst{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}#tst blockquote{margin:0;background:var(--g2);border-radius:16px;padding:18px}#tst cite{display:block;margin-top:8px;font-style:normal;font-weight:600;color:var(--g)}
+#wa{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px #0003;z-index:5;transition:bottom .2s}#wa svg{width:32px;height:32px}
+#bar.on~#wa{bottom:86px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s;z-index:6}.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){#wa,.toast{transition:none}}
 @media(prefers-reduced-motion:reduce){#bar{transition:none}}
 </style>
 </head>
 <body>
+<div id="oferta" hidden></div>
 <div class="top"><div class="w">
   <nav><a class="brand" href="#" aria-label="Tobá, Aumenta tu bienestar"><svg viewBox="0 0 205 70"><circle cx="13" cy="22" r="11" fill="#4c9a3c"/><line x1="46" y1="14" x2="22" y2="56" stroke="#24594c" stroke-width="18" stroke-linecap="round"/><text class="wm" x="72" y="56" font-family="Outfit,sans-serif" font-weight="600" font-size="58">Tobá</text></svg></a><span class="links"><a href="#nosotros">Nosotros</a><a href="#envios">Envíos</a><a href="#preguntas">Preguntas</a><a class="btn y" href="#productos">Ver productos</a></span></nav>
 </div></div>
@@ -97,7 +107,9 @@ details p{margin:8px 0 0;color:var(--mut)}
 <main class="w">
  <h2 id="productos">Productos</h2>
  <p class="note" id="demo">Productos de ejemplo: se reemplazan por el catálogo real antes de compartir el enlace.</p>
+ <div class="chips" id="chips" hidden></div>
  <div class="grid" id="grid"></div>
+ <section id="opiniones" hidden><h2>Lo que dicen nuestros clientes</h2><div id="tst"></div></section>
 
  <h2>Cómo comprar</h2>
  <div class="how">
@@ -142,7 +154,9 @@ details p{margin:8px 0 0;color:var(--mut)}
 
 <footer><div class="w"><b>Tobá</b> · Aumenta tu bienestar<br> · Productos naturales, orgánicos y saludables · Colombia<br><span id="wtxt"></span><br><a href="#preguntas">Preguntas frecuentes</a> · <a href="#envios">Envíos</a> · <a href="#nosotros">Nosotros</a></div></footer>
 
+<div class="toast" id="toast" role="status"></div>
 <div id="bar"><div class="w"><span><span id="items"></span> · <span id="total"></span></span><a class="btn y" id="go" href="#">Pedir por WhatsApp</a></div></div>
+<a id="wa" href="#" aria-label="Escríbanos por WhatsApp"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
 
 <script>
 {
@@ -153,12 +167,29 @@ const PRODUCTOS = [
  {n:'Café orgánico tostado', p:'Bolsa 500 g', v:32000, img:''},
  {n:'Panela orgánica', p:'Bloque 1 kg', v:9000, img:''},
 ];
+const OFERTA = ''; // Ej: 'Envío gratis en su primera compra desde $80.000'. Vacío = no se muestra.
+const OPINIONES = []; // Solo opiniones reales de clientes: {t:'texto', n:'Nombre, Ciudad'}
+// Cada producto puede llevar c:'Categoría' y tags:['Sin azúcar','Orgánico'] (solo si es cierto)
 // ========================
 const $=i=>document.getElementById(i);
 const cop=v=>'$'+v.toLocaleString('es-CO');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const q=PRODUCTOS.map(()=>0);
-$('grid').innerHTML=PRODUCTOS.map((x,i)=>`<article class="card"><div class="ph">${x.img?`<img src="${esc(x.img)}" alt="${esc(x.n)}">`:`<b>${esc(x.n[0])}</b>`}</div><div class="cb"><h3>${esc(x.n)}</h3><small>${esc(x.p)}</small><span class="pr">${cop(x.v)}</span><div class="qty"><button data-i="${i}" data-d="-1" aria-label="Quitar ${esc(x.n)}">−</button><output id="q${i}">0</output><button data-i="${i}" data-d="1" aria-label="Agregar ${esc(x.n)}">+</button></div></div></article>`).join('');
+$('grid').innerHTML=PRODUCTOS.map((x,i)=>`<article class="card" data-c="${esc(x.c||'')}"><div class="ph">${x.img?`<img src="${esc(x.img)}" alt="${esc(x.n)}">`:`<b>${esc(x.n[0])}</b>`}</div><div class="cb"><h3>${esc(x.n)}</h3><small>${esc(x.p)}</small>${(x.tags||[]).length?`<div class="tags">${x.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:''}<span class="pr">${cop(x.v)}</span><button class="add" data-i="${i}" data-d="1">Agregar al pedido</button><div class="qty"><button data-i="${i}" data-d="-1" aria-label="Quitar ${esc(x.n)}">−</button><output id="q${i}">0</output><button data-i="${i}" data-d="1" aria-label="Agregar ${esc(x.n)}">+</button></div></div></article>`).join('');
+const ev=(p,t)=>{try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:p,title:t||p,event:true})}catch(e){}};
+const once={};const ev1=(p,t)=>{if(!once[p]){once[p]=1;ev(p,t)}};
+if(OFERTA){$('oferta').textContent=OFERTA;$('oferta').hidden=false}
+if(OPINIONES.length){$('tst').innerHTML=OPINIONES.map(o=>`<blockquote>“${esc(o.t)}”<cite>${esc(o.n)}</cite></blockquote>`).join('');$('opiniones').hidden=false}
+const cats=[...new Set(PRODUCTOS.map(x=>x.c).filter(Boolean))];
+if(cats.length>1){$('chips').innerHTML=['Todos',...cats].map((c,i)=>`<button aria-pressed="${i==0}" data-c="${i?esc(c):''}">${esc(c)}</button>`).join('');$('chips').hidden=false;
+ $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('chips').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));document.querySelectorAll('.card').forEach(c=>c.hidden=!!b.dataset.c&&c.dataset.c!==b.dataset.c);ev1('toba-filtro','Usó filtro')})}
+$('wa').href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent('Hola Tobá, tengo una pregunta sobre sus productos.');
+$('wa').addEventListener('click',()=>ev('toba-pregunta-whatsapp','Pregunta por WhatsApp'));
+let tt;const toast=m=>{$('toast').textContent=m;$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),1600)};
+// Medición de atención: una visita "atendida" es la que interactúa, baja a la mitad o se queda 30 s
+const eng=()=>ev1('toba-atendida','Visita atendida');
+setTimeout(()=>{if(!document.hidden){ev1('toba-30s','Se quedó 30 s');eng()}},30000);
+addEventListener('scroll',()=>{const f=(scrollY+innerHeight)/document.documentElement.scrollHeight;if(f>.5){ev1('toba-scroll-50','Bajó a la mitad');eng()}if(f>.95)ev1('toba-scroll-fin','Llegó al final')},{passive:true});
 if(WHATSAPP)$('wtxt').textContent='Pedidos por WhatsApp: +'+WHATSAPP;
 function msg(){
  const l=PRODUCTOS.map((x,i)=>q[i]?`• ${q[i]} x ${x.n} (${x.p}) = ${cop(q[i]*x.v)}`:'').filter(Boolean);
@@ -174,7 +205,7 @@ function draw(){
  $('go').href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg());
  $('go').dataset.ok=$('acepto').checked?'1':'';
 }
-$('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;q[i]=Math.max(0,q[i]+ +b.dataset.d);draw()});
+$('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;q[i]=Math.max(0,q[i]+ +b.dataset.d);draw();if(+b.dataset.d>0){toast('Agregado: '+PRODUCTOS[i].n);ev1('toba-agrego','Agregó producto');eng()}});
 $('f').addEventListener('input',draw);
 $('go').addEventListener('click',e=>{if(!$('acepto').checked||!$('nom').value.trim()||!$('dir').value.trim()){e.preventDefault();$('datos').scrollIntoView({behavior:'smooth'});$('aviso').hidden=false}});
 $('f').addEventListener('change',draw);
